@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": ["./*"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    
+    // Adicionar/modificar estas opções:
+    "strict": true,                               // Ativa todas as verificações de tipo rigorosas
+    "noUnusedLocals": true,                       // Reporta erros em variáveis locais não utilizadas
+    "noUnusedParameters": true,                    // Reporta erros em parâmetros não utilizados
+    "noFallthroughCasesInSwitch": true,            // Reporta fallthrough em switch
+    "forceConsistentCasingInFileNames": true       // Garante que nomes de arquivo usem maiúsculas/minúsculas consistentes
+  }
+}
